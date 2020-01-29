@@ -13,7 +13,14 @@
 |1|What kind of device do you want?|The device should be semi-automatic|Objective|
 |2|Do you want the device to be portable or not?|The device should be portable|Objective|
 |3|Machine should interact with user or not|Machine should have a user interface|Objective|
-|4|How the machine should be controlled|It should be controlled with the help of a controller preferably bluetooth or arduino|Objective|
+|4|How the device should be controlled|It should be controlled with the help of a controller preferably bluetooth or arduino|Objective|
+|5|Do you want to display scores in score board?|Yes|Function|
+|6|What kind of striking power you need?|The striking force to be controllable|Function|
+|7|What will the size or dimensions?|It should be 35 inch|Constraints|
+|8|Should device turn on battery or on live?|It should be live,power supply operated system|Constraints|
+|9|For how many hours it must work?|3 hours|Constraints|
+|10|How much the device should cost?|rupees 3000|Constraints|
+
 **### PROBLEM DEFINITION :**
 
 
