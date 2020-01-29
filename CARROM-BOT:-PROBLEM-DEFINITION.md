@@ -1,4 +1,4 @@
-1.******### PROBLEM DEFINATION:******
+1.******### PROBLEM DEFINITION:******
 
 The need statement is " ### CARROM ROBOT".
 
