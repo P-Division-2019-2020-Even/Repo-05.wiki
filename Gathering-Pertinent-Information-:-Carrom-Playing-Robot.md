@@ -26,7 +26,7 @@ A vision guided intelligent cartesian robot playing a game of carrom. It does no
 
 * According to us,components required to build a carrom playing robot:
 
-|Sl.no|Component|Application|
+|Sl.no|Components|Applications|
 |-|-|-|
 |1.|DC Motor|To control the movement.| 
 |2.|Servo motor|To set Angular Position.|
