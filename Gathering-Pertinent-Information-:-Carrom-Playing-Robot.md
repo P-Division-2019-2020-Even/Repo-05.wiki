@@ -38,4 +38,4 @@ A vision guided intelligent cartesian robot playing a game of carrom. It does no
 |8.|Arduino board|A micro-controller, can be used to control any mechanism.| 
 |9.|Spring|To vary striking impact force acting on striker.|
 |10.|Sliders|To make the robot to move on a edge of carrom board.|
-|11.|IR sensor|To sense the carrom coin|
+|11.|IR sensor|To sense the carrom coin.|
