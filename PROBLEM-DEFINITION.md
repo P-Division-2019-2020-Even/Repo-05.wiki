@@ -12,14 +12,17 @@
 |-|-|-|-|
 |1|What kind of device do you want?|The device should be semi-automatic|Objective|
 |2|Do you want the device to be portable or not?|The device should be portable|Objective|
-|3|Machine should interact with user or not|Machine should have a user interface|Objective|
+|3|Do you want the machine to have a UI?|Machine should have a user interface|Objective|
 |4|How the device should be controlled|It should be controlled with the help of a controller preferably bluetooth or arduino|Objective|
-|5|Do you want to display scores in score board?|Yes|Function|
+|5|How the machine should move on the side of board|The machine should be able to slide on the side of the board as per in the input given by the user|Function|
 |6|What kind of striking power you need?|The striking force to be controllable|Function|
-|7|What will the size or dimensions?|It should be 35 inch|Constraints|
-|8|Should device turn on battery or on live?|It should be live,power supply operated system|Constraints|
-|9|For how many hours it must work?|3 hours|Constraints|
-|10|How much the device should cost?|rupees 3000|Constraints|
+|7|What extra features do you need?|The striking should be at angle specified by the user|Function|
+|8|Do you want to display scores in score board?|Yes|Function|
+|9|Any alert signal for for a point being scored|Yes machine should alert after a point is scored|Function|
+|10|What will the size or dimensions?|It should be of 35 inches and should easily fit on any side of the board|Constraint|
+|11|Should device run on battery or on direct supply?|It should function on direct power supply|Constraint|
+|12|For how many continuous hours it must work?|3 hours|Constraint|
+|13|How much the device should cost?|rupees 3000|Constraint|
 
 **### PROBLEM DEFINITION :**
 
