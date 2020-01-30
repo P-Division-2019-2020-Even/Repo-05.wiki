@@ -22,7 +22,7 @@
 |10|What will the size or dimensions?|It should be of 35 inches and should easily fit on any side of the board|Constraint|
 |11|Should device run on battery or on direct supply?|It should function on direct power supply|Constraint|
 |12|For how many continuous hours it must work?|3 hours|Constraint|
-|13|How much the device should cost?|rupees 3000|Constraint|
+|13|How much the device should cost?|Machine should be made within 3000 Rupees|Constraint|
 
 **### PROBLEM DEFINITION :**
 
