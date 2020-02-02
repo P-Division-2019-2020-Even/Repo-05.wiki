@@ -1,29 +1,66 @@
 # 1.PROBLEM DEFINITION
 
-### 1.1.Need Statement:
+### Need Statement:
 
 There is a robotic competition organised in the KLETECH University. The Competition will be between two robots controlled by players.
 
-### 1.2.Questions and Answers:
+### 1.1 Questions and Answers:
 
 |Serial No.|Questions|Answers|Objective/Function/Constraint|
 |-|-|-|-|
-|1|What kind of device do you want?|The device should be semi-automatic|Objective|
-|2|Do you want the device to be portable or not?|The device should be portable|Objective|
-|3|Do you want the machine to have a UI?|Machine should have a user interface|Objective|
-|4|How the device should be controlled|It should be controlled with the help of a controller preferably bluetooth or ardiuno|Objective|
-|5|How the machine should move on the side of board|The machine should be able to slide on the side of the board as per in the input given by the user|Function|
-|6|What kind of striking power you need?|The striking force to be controllable|Function|
-|7|What extra features do you need?|The striking should be at angle specified by the user|Function|
-|8|Do you want to display scores in score board?|Yes|Function|
-|9|Any alert signal for for a point being scored|Yes machine should alert after a point is scored|Function|
-|10|What will the size or dimensions?|It should be of 35 inches and should easily fit on any side of the board|Constraint|
-|11|Should device run on battery or on direct supply?|It should function on direct power supply|Constraint|
-|12|For how many continuous hours it must work?|3 hours|Constraint|
-|13|How much the device should cost?|Machine should be made within 3000 Rupees|Constraint|
+|1|What kind of device do you want?|The Device should be Semi-automatic.|Objective|
+|2|Do you want the device to be portable or not?|The device should be portable.|Objective|
+|3|Do you want the machine to have a User-Interface?|Machine should have a User-Interface.|Objective|
+|4|How the device should be controlled?|It should be controlled with the help of a controller preferably Bluetooth or Arduino.|Objective|
+|5|Do you want the device to move on any side of the board?|The machine should be able to slide on any side of the board as per the input given by the user.|Function|
+|6|What kind of striking force you need?|The striking force to be controllable.|Function|
+|7|What extra features do you need?|The striking should be at angle specified by the user.|Function|
+|8|Do you want to display scores in score board?|Device should display the scoreboard.|Function|
+|9|Do you want alerting mechanism in the machine?|Yes, the Machine should alert on scoring every single point.|Function|
+|10|What should be the size or dimensions of the device?|It should be of 35 inches in length and should easily fit on any side of the board.|Constraint|
+|11|Should device run on battery or on direct supply?|It should function on direct power supply.|Constraint|
+|12|For how many continuous hours it must work?|Th device should work continuously for 3 hours.|Constraint|
+|13|How much the device should cost?|Machine should be made within 3000 Rupees.|Constraint|
 
-|Serial.no|Objectives|Functions|Constraints|
-|-|-|-|-|
+### 1.2 Basic Survey and Requirements
+|Observation from Surveys|Requirements|
+|-|-|
+|1. Weight of Machine|It should be easy to carry and transportable|
+|2. Number of operations|The machine should work fine for at least 8 to 10 attempts|
+|3. Cost|Machine should be built with minimum budget|
+|4. Materials to be used|Materials used to build, must be non toxic and light weight|
+|5. Number of carrom coins to be fired|The machine should fire one carrom coin at a time|
+
+### 1.3 Identifying Client's Objectives
+
+_Step 1: Prepare list of design objectives_
+
+|Sl.No|Objectives|
+|-|-|
+|01|The Device should be Semi-automatic.|
+|02|The device should be portable.|
+|03|Machine should have a User-Interface.|
+|04|It should be controlled with the help of a controller preferably Bluetooth or Arduino.|
+
+### 1.4 Identify Constraints
+
+_Step 1: Prepare a list of design constraints_
+
+|Sl.No|Constraints|
+|-|-|
+|01|The device should be of 35 inches in length and should easily fix on any side 
+
+### 1.5 Establish Functions
+
+_Step 1: Prepare a list of design functions_
+
+|Sl.No|Functions|
+|-|-|
+|01|Th Device should slide on any slide of the board as per the user input.|
+|02|Striking impact force of the device should be controllable.| 
+|03|Firing angle of the device should be controllable.|
+|04|The device should maintain and display scoreboard.|
+|05|The device should alert the user on earning every single point|
 
 ### 1.3.Problem Definition:
 The device should be semiautomatic and it must be portable. This bot is user friendly ,hence these were the objectives.
