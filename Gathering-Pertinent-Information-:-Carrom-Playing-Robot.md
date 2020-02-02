@@ -34,3 +34,19 @@ Fig.1 Carrom playing robot
 
 Fig.2 Laser guided robot
 
+### List of some basic components required
+
+
+|Sl.no|Components|Mechanism|Link|
+|-|-|-|-|
+|1.|DC Motor|To control the movement.|https://youtu.be/G2WJvblxAGQ|
+|2.|Servo motor|To set Angular Position.|https://youtu.be/y6Z6bilI6To|
+|3.|Stepper motor|Computer controlled stepper motors are used for motion-control positioning system.|
+|4.|Single strand wire|For connection purpose.|
+|5.|DC Adapter|Type of external power supply.|
+|6.|Jumper wires|For connection purpose.|
+|7.|Buzzer|To produce alert sounds.|
+|8.|Arduino board|A micro-controller, can be used to control any mechanism.| 
+|9.|Spring|To vary striking impact force acting on striker.|
+|10.|Sliders|To make the robot to move on a edge of carrom board.|
+|11.|IR sensor|To sense the carrom coin.|
