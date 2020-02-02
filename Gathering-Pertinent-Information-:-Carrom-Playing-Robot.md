@@ -24,3 +24,13 @@ https://youtu.be/18IkxVzs_Zk]
 
 It is a robot intended to play carrom, it uses IR sensing technique and lasers to hit a coin. Initially the slider aligns with the pocket and coin and then using laser it hits the coin.
 
+### Some similar models:
+
+![Fig.1 Carrom playing robot](https://i.ytimg.com/vi/zO7UWYddKAI/maxresdefault.jpg)
+
+Fig.1 Carrom playing robot
+
+![Laser guided robot](https://i.ytimg.com/vi/18IkxVzs_Zk/hqdefault.jpg)
+
+Fig.2 Laser guided robot
+
