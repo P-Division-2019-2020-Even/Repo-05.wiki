@@ -9,12 +9,12 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |Serial No.|Questions|Answers|Objective/Function/Constraint|
 |-|-|-|-|
 |1|What kind of device do you want?|The Device should be Semi-automatic.|Objective|
-|2|Do you want the device to be portable or not?|The device should be portable.|Objective|
+|2|Do you want the device to be portable?|The device should be portable.|Objective|
 |3|Do you want the machine to have a User-Interface?|Machine should have a User-Interface.|Objective|
 |4|How the device should be controlled?|It should be controlled with the help of a controller preferably Bluetooth or Arduino.|Objective|
 |5|Do you want the device to move on any side of the board?|The machine should be able to slide on any side of the board as per the input given by the user.|Function|
-|6|What kind of striking force you need?|The striking force to be controllable.|Function|
-|7|What extra features do you need?|The striking should be at angle specified by the user.|Function|
+|6|What kind of striking force you need?|Controllable striking impact force.|Function|
+|7|What extra features do you need?|Firing of the striker should be done at an angle specified by the user.|Function|
 |8|Do you want to display scores in score board?|Device should display the scoreboard.|Function|
 |9|Do you want alerting mechanism in the machine?|Yes, the Machine should alert on scoring every single point.|Function|
 |10|What should be the size or dimensions of the device?|It should be of 35 inches in length and should easily fit on any side of the board.|Constraint|
@@ -65,9 +65,11 @@ _Step 1: Prepare a list of design functions_
 |04|The device should maintain and display scoreboard.|
 |05|The device should alert the user on earning every single point|
 
-### 1.3.Problem Definition:
-The device should be semiautomatic and it must be portable. This bot is user friendly ,hence these were the objectives.
+***
 
-The device should know the roles of carrom bot.So that it must play or function. The striking force is to be controllable and not constant. It must be of size 40 X 40 inches ,movable on the side of the board.It should display scores in scores board.It should have alerting mechanism,like there should be some sensor buzzer/beep/signals while scoring.These were the main features called as functions.
+**_Problem Definition:-_**
 
-The constraints were:the machine should not turn on battery,it should be live means it should be power supply operated system.The device should work constant for three hours.The machine should cost for rupees 3000.
+_Design a semi-automatic carrom playing robot, which is able to strike a carrom striker at specified angle with specified impact force, it should be portable and user-friendly. Machine should not exceed the length of 35 inches, should be able to fire a single striker at a time, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours on direct power supply. Machine should alert the user on scoring a every single point and also it should maintain score count._
+
+
+***
