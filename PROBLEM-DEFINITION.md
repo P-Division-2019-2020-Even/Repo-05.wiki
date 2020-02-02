@@ -20,7 +20,7 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |10|What should be the size or dimensions of the device?|It should be of 35 inches in length and should easily fit on any side of the board.|Constraint|
 |11|Should device run on battery or on direct supply?|It should function on direct power supply.|Constraint|
 |12|For how many continuous hours it must work?|Th device should work continuously for 3 hours.|Constraint|
-|13|How much the device should cost?|Machine should be made within 3000 Rupees.|Constraint|
+|13|How much the device should cost?|Machine should be made within 4000 Rupees.|Constraint|
 
 ### 1.2 Basic Survey and Requirements
 |Observation from Surveys|Requirements|
@@ -48,7 +48,10 @@ _Step 1: Prepare a list of design constraints_
 
 |Sl.No|Constraints|
 |-|-|
-|01|The device should be of 35 inches in length and should easily fix on any side 
+|01|The device should be of 35 inches in length and should easily fix on any side of the board|
+|02|The device should run on direct power supply.|
+|03|The device should work continuously for 3 hours.|
+|04| The device should be made within 4000 rupees|
 
 ### 1.5 Establish Functions
 
