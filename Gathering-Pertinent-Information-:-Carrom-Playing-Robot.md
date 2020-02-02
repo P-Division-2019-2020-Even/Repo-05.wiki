@@ -6,4 +6,21 @@ Today robots are widely used in many fields and disciplines. A robot is a machin
 
 ### Pertinent Information
 
-Robots are also contributing in the field of indoor games and computer games, one among those is carrom playing robot which can strike a carrom striker at various firing angles with varying impact force. These robots are mostly useful in competitions, where they are made to play and are controlled by players.The inputs like firing angle and impact force are given by  
+Robots are also contributing in the field of indoor games and computer games, one among those is carrom playing robot which can strike a carrom striker at various firing angles with varying impact force. These robots are mostly useful in competitions, where they are made to play and are controlled by players.The inputs like firing angle and impact force are given to the carrom playig robot through a mobile application. 
+
+### Some similar robots:
+
+Presently there are some similar robots which can play carrom using various mechanisms for examples:
+
+* **Carrom playing robot:**
+
+https://youtu.be/zO7UWYddKAI
+
+This product takes snapshots before every move through a webcam and detects, classifies the coins as black or white using Image Processing. Using an algorithm it decides all possible shots and selects the best one! The machine can move on the side of the carrom board. 
+
+* **Laser guided robot:**
+
+https://youtu.be/18IkxVzs_Zk]
+
+It is a robot intended to play carrom, it uses IR sensing technique and lasers to hit a coin. Initially the slider aligns with the pocket and coin and then using laser it hits the coin.
+
