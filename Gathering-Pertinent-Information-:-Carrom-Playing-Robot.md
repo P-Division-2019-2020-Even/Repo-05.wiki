@@ -34,8 +34,15 @@ Fig.1 Carrom playing robot
 
 Fig.2 Laser guided robot
 
-### List of some basic components required
+![](https://user-images.githubusercontent.com/59958010/73636731-98bb5100-468c-11ea-92b0-7dcf4f1b0284.jpg)
 
+Fig.3 Carrom playing arm
+
+![](https://user-images.githubusercontent.com/59958010/73637050-62320600-468d-11ea-8a24-e6e1afd6ed81.jpg)
+
+Fig.4 Carrom-bot with back-shot
+
+### List of some basic components required
 
 |Sl.no|Components|Mechanism|Link|
 |-|-|-|-|
@@ -50,3 +57,13 @@ Fig.2 Laser guided robot
 |9.|Spring|To vary striking impact force acting on a striker.|https://youtu.be/Py7qnXtMIUA|
 |10.|Sliders|To make the robot to move on a edge of carrom board.|...|
 |11.|IR sensor|To sense the carrom coin.|https://youtu.be/nF8z7RcEulk|
+
+### References
+
+1. Carrom playing robot using basics of visual robotics: https://youtu.be/uHD-O9Fsa4Q
+
+2. A vision guided intelligent cartesian robot playing a game of carrom: https://youtu.be/rLeYTaSe_hE
+
+3. Carrom Playing Robot - Singapore Robotic Games 2005.AVI: https://youtu.be/jHkRSSSksBA
+
+4. Robo Carrom |Technobots |: https://youtu.be/Rk3Jb1y9VA8
