@@ -50,4 +50,4 @@
 
 ![](https://user-images.githubusercontent.com/59957875/73861995-ea6a0400-4863-11ea-9001-6fcc99c6010f.jpg)
 
-Fig 1: Selected Design
+**Fig 1: Selected Design**
