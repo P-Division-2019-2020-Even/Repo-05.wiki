@@ -13,17 +13,23 @@
 
 Fig 1: Conceptual Design 1
 
+***
+
 ### 3.2.2 Concept 2
 
 ![](https://user-images.githubusercontent.com/59957875/73862968-54cf7400-4865-11ea-81f2-e7cd6c5d51a8.jpg)
 
 Fig 2: Conceptual Design 2
 
+***
+
 ### 3.2.3 Concept 3
 
 ![](https://user-images.githubusercontent.com/59957875/73864067-08853380-4867-11ea-86cd-29882a9993d1.jpg)
 
 Fig 3: Conceptual Design 3
+
+***
 
 ### 3.2.4 Concept 4
 
