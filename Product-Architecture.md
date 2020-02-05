@@ -9,12 +9,17 @@
 |5|Alert on scoring every single point|
 |6|Maintain score count|
 
+***
+
 ###  **2.2 Function Tree**
 
 ![](https://user-images.githubusercontent.com/60176368/73831880-128a4080-482d-11ea-82ef-bfccd7c86538.jpg)
 
+***
+
 ### **2.3 Functional Clustering**
 
+![](https://user-images.githubusercontent.com/60176368/73867259-62d4c300-486c-11ea-8571-f93a7d8ca271.png)
 
 
 ### **2.3.1 Sub Systems Identified**
