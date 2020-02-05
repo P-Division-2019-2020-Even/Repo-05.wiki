@@ -1,6 +1,6 @@
-# 4 Concept Selection
+# 4. Concept Selection
 
-## 4.1 Weightage to Objective
+### 4.1 Weightage to Objective
 
 |Sl.No|Objectives|Weightages|
 |-|-|-|
@@ -9,18 +9,39 @@
 |3.|User-Interface|5|
 |4.|Controller|9|
 
-***
-
-
 ### 4.2 PUGH Chart
 
 |**Objectives**|**Weightage**|**Concept 1**|**Concept 2**|**Concept 3**|**Concept 4**|
 |-|-|-|-|-|-|
 |**Semi-automatic**|8|0|Datum|0|0|
 |**Portability**|7|+|Datum|-|-|
-|**User-Interface**|5|+|Datum|+|-|
+|**User-Interface**|5|+|Datum|+|+|
 |**Controller**|9|+|Datum|0|+|
-|**+Score**||21|0|5|9|
-|**-Score**||0|0|7|-12|
-|**Total**||21|0|-2|-3|
+|**+Score**||21|0|5|14|
+|**-Score**||0|0|7|-7|
+|**Total**||21|0|-2|7|
 
+### 4.3 Justification
+
+|**Concepts**|**Objectives**|**Score Given**|**Justification**|
+|-|-|-|-|
+|**Concept 1**|
+||Semi-automatic|0|The Datum and the design have almost similar kind of automation.| 
+||Portability|+|Datum consumes more space than that of the design.|
+||User-Interface|+|Spring firing mechanism is more feasible to user.|
+||Controller|+|Arduino controller is more feasible than that of Bluetooth controller.|
+|**Concept 2**|
+||Semi-automatic|Datum|
+||Portability|Datum|
+||User-Interface|Datum|
+||Controller|Datum|
+|**Concept 3**|
+||Semi-automatic|0|Automation of the design and the datum is similar.|
+||Portability|-|The Design weighs more than that of the datum.|
+||User-Interface|+|Spring firing mechanism is more feasible to user.|
+||Controller|0|The Datum and the Design both uses Bluetooth Controller.|
+|**Concept 4**|
+||Semi-automatic|0|Automation of the design and the datum is similar.|
+||Portability|-|The Design consumes more space than that of the datum.|
+||User-Interface|+|Trigger mechanism is more feasible than that of solenoid firing.|
+||Controller|+|Arduino controller is more feasible than that of Bluetooth controller.|
