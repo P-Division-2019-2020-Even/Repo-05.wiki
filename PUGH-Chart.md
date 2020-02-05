@@ -45,3 +45,9 @@
 ||Portability|-|The Design consumes more space than that of the datum.|
 ||User-Interface|+|Trigger mechanism is more feasible than that of solenoid firing.|
 ||Controller|+|Arduino controller is more feasible than that of Bluetooth controller.|
+
+### 4.4 Selected Design
+
+![](https://user-images.githubusercontent.com/59957875/73861995-ea6a0400-4863-11ea-9001-6fcc99c6010f.jpg)
+
+Fig 1: Selected Design
