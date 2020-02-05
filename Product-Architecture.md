@@ -1,6 +1,11 @@
-# Conceptual Design and Product Architecture
+# Product Architecture
 
-### 2.1 Establishing Functions
+***
+
+
+### **2.1 Establishing Functions**
+
+
 
 |Sl.No|Functions|
 |-|-|
@@ -11,3 +16,7 @@
 |5|Run on user input|
 |6|Alert on scoring every single point|
 |7|Maintain score count|
+
+***
+### # **2.2 Function Tree**
+
