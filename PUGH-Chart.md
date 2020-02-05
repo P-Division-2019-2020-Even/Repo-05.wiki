@@ -9,6 +9,9 @@
 |3.|User-Interface|5|
 |4.|Controller|9|
 
+***
+
+
 ### 4.2 PUGH Chart
 
 |**Objectives**|**Weightage**|**Concept 1**|**Concept 2**|**Concept 3**|**Concept 4**|
