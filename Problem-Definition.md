@@ -4,6 +4,8 @@
 
 There is a robotic competition organised in the KLETECH University. The Competition will be between two robots controlled by players.
 
+***
+
 ### 1.1 Questions and Answers:
 
 |Serial No.|Questions|Answers|Objective/Function/Constraint|
@@ -22,6 +24,8 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |12|For how many continuous hours it must work?|Th device should work continuously for 3 hours.|Constraint|
 |13|How much the device should cost?|Machine should be made within 4000 Rupees.|Constraint|
 
+***
+
 ### 1.2 Basic Survey and Requirements
 |Observation from Surveys|Requirements|
 |-|-|
@@ -30,6 +34,8 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |3. Cost|Machine should be built with minimum budget|
 |4. Materials to be used|Materials used to build, must be non toxic and light weight|
 |5. Number of carrom coins to be fired|The machine should fire one carrom coin at a time|
+
+***
 
 ### 1.3 Identifying Client's Objectives
 
@@ -42,6 +48,8 @@ _Step 1: Prepare list of design objectives_
 |03|Machine should have a User-Interface.|
 |04|It should be controlled with the help of a controller preferably Bluetooth or Arduino.|
 
+***
+
 ### 1.4 Identify Constraints
 
 _Step 1: Prepare a list of design constraints_
@@ -52,6 +60,8 @@ _Step 1: Prepare a list of design constraints_
 |02|The device should run on direct power supply.|
 |03|The device should work continuously for 3 hours.|
 |04| The device should be made within 4000 rupees|
+
+***
 
 ### 1.5 Establish Functions
 
