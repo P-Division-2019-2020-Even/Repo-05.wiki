@@ -29,7 +29,7 @@
 ||Semi-automatic|0|The Datum and the design have almost similar kind of automation.| 
 ||Portability|+|Datum consumes more space than that of the design.|
 ||User-Interface|+|Spring firing mechanism is more user friendly and LCD will give more clear idea than any other means.|
-||Controller|+|Bluetooth controller is more feasible than that of Arduino controller.|
+||Controller|+|Bluetooth controller is more feasible than that of Arduino controller and is more user friendly we can build custom application.|
 |**Concept 2**|
 ||Semi-automatic|Datum|
 ||Portability|Datum|
@@ -43,7 +43,7 @@
 |**Concept 4**|
 ||Semi-automatic|0|Automation of the design and the datum is similar.|
 ||Portability|-|The Design consumes more space than that of the datum.|
-||User-Interface|+|Trigger mechanism is more feasible than that of solenoid firing.|
+||User-Interface|+|Meter method used for alerting is not that efficient.|
 ||Controller|-|Arduino controller is less feasible than that of Bluetooth controller.|
 
 ### 4.4 Selected Design
