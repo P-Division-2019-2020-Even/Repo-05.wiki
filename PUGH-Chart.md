@@ -17,9 +17,9 @@
 |**Portability**|7|+|Datum|-|-|
 |**User-Interface**|5|+|Datum|+|+|
 |**Controller**|9|+|Datum|0|+|
-|**+Score**||21|0|5|14|
-|**-Score**||0|0|7|-7|
-|**Total**||21|0|-2|7|
+|**+Score**||21|0|5|5|
+|**-Score**||0|0|7|-16|
+|**Total**||21|0|-2|-11|
 
 ### 4.3 Justification
 
@@ -28,7 +28,7 @@
 |**Concept 1**|
 ||Semi-automatic|0|The Datum and the design have almost similar kind of automation.| 
 ||Portability|+|Datum consumes more space than that of the design.|
-||User-Interface|+|Spring firing mechanism is more feasible to user.|
+||User-Interface|+|Spring firing mechanism is more user friendly and LCD will give more clear idea than any other means.|
 ||Controller|+|Bluetooth controller is more feasible than that of Arduino controller.|
 |**Concept 2**|
 ||Semi-automatic|Datum|
@@ -39,12 +39,12 @@
 ||Semi-automatic|0|Automation of the design and the datum is similar.|
 ||Portability|-|The Design weighs more than that of the datum.|
 ||User-Interface|+|Spring firing mechanism is more feasible to user.|
-||Controller|0|The Datum and the Design both uses Bluetooth Controller.|
+||Controller|0|The Datum and the Design both uses Arduino Controller.|
 |**Concept 4**|
 ||Semi-automatic|0|Automation of the design and the datum is similar.|
 ||Portability|-|The Design consumes more space than that of the datum.|
 ||User-Interface|+|Trigger mechanism is more feasible than that of solenoid firing.|
-||Controller|+|Arduino controller is more feasible than that of Bluetooth controller.|
+||Controller|-|Arduino controller is less feasible than that of Bluetooth controller.|
 
 ### 4.4 Selected Design
 
