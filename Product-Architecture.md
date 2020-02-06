@@ -25,6 +25,6 @@
 ### **2.3.1 Sub Systems Identified**
 
 1. Positioning Unit
-2. Firing Unit
+2. Functioning Unit
 3. Interface Unit
 4. Casing Unit 
