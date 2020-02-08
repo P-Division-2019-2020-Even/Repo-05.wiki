@@ -73,7 +73,7 @@ _Step 1: Prepare a list of design functions_
 
 |Sl.No|Functions|
 |-|-|
-|01|Th Device should move on side of the board as per the user input.|
+|01|The Device should move on a particular side of the board as per the user input.|
 |02|Striking impact force of the device should be controllable.| 
 |03|The device should be able to fire the striker at different angles(should take user input).|
 |04|The device should alert the user on earning every single point|
