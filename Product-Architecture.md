@@ -2,12 +2,12 @@
 
 |Sl.No|Functions|
 |-|-|
-|1|Able to slide on any side of the board|
-|2|Hit the striker with varying impact force|
-|3|Adjust firing angles|
-|4|Run on user input|
-|5|Alert on scoring every single point|
-|6|Maintain score count|
+|1|Able to move on a particular side of the board|
+|2|Hold the carrom striker|
+|3|Hit the striker with varying impact force|
+|4|Adjust firing angles|
+|5|Accept user input|
+|6|Alert on scoring every single point|
 
 ***
 
