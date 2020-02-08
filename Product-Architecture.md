@@ -13,7 +13,7 @@
 
 ###  **2.2 Function Tree**
 
-
+![](https://user-images.githubusercontent.com/59957875/74081351-0ba13f00-4a74-11ea-9659-3a66f9867f82.jpg)
 
 ***
 
