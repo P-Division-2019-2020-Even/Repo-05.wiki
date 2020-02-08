@@ -1,6 +1,7 @@
 ## 3.1 Establishing Means-Morphological Chart
 
 ![](https://user-images.githubusercontent.com/60176368/74083356-0ef2f580-4a89-11ea-80c1-b8d72279f544.png)
+![](https://user-images.githubusercontent.com/60176368/74083373-5d07f900-4a89-11ea-89b0-3c3c9088935b.png)
 
 ***
 
