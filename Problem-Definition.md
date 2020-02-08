@@ -82,7 +82,7 @@ _Step 1: Prepare a list of design functions_
 
 **_Problem Definition:-_**
 
-_Design a semi-automatic carrom playing robot, which is able to strike a carrom striker at specified angle with specified impact force, it should be portable and user-friendly. Machine should not exceed the length of 35 inches, should be able to fire a single striker at a time, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours on direct power supply. Machine should alert the user on scoring a every single point and also it should maintain score count._
+_Design a semi-automatic carrom playing robot, which is able to strike a carrom striker at specified angle with specified impact force, it should be portable and user-friendly. Machine should not exceed the length of 35 inches, should be able to fire a single striker at a time, budget to build should not exceed Rs. 4000 and it should work continuously for 3 hours on direct power supply. Machine should alert the user on scoring a every single point._
 
 
 ***
