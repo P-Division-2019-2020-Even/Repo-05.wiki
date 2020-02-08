@@ -19,7 +19,7 @@
 
 ### **2.3 Functional Clustering**
 
-
+![](https://user-images.githubusercontent.com/59957875/74081318-a8171180-4a73-11ea-9052-8a7614a57a77.jpg)
 
 ### **2.3.1 Sub Systems Identified**
 
