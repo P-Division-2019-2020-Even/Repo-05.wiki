@@ -9,7 +9,7 @@
 ## 3.2 Concept Generation
 ### 3.2.1 Concept 1
 
-
+![](https://user-images.githubusercontent.com/59957875/74080384-90d32680-4a69-11ea-86c1-e48eff29bdbf.jpg)
 
 Fig 1: Conceptual Design 1
 
@@ -17,7 +17,7 @@ Fig 1: Conceptual Design 1
 
 ### 3.2.2 Concept 2
 
-
+![](https://user-images.githubusercontent.com/59957875/74080385-96307100-4a69-11ea-9b52-c4c162c9bff6.jpg)
 
 Fig 2: Conceptual Design 2
 
@@ -25,7 +25,7 @@ Fig 2: Conceptual Design 2
 
 ### 3.2.3 Concept 3
 
-
+![](https://user-images.githubusercontent.com/59957875/74080386-9b8dbb80-4a69-11ea-9f09-e429d4521965.jpg)
 
 Fig 3: Conceptual Design 3
 
