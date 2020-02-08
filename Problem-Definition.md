@@ -10,7 +10,7 @@ There is a robotic competition organised in the KLETECH University. The Competit
 
 |Serial No.|Questions|Answers|Objective/Function/Constraint|
 |-|-|-|-|
-|1|What kind of device do you want?|The Device should be Semi-automatic.|Objective|
+|1|What kind of device do you want?|The Device should be Semi-automatic and must function on user input.|Objective|
 |2|Do you want the device to be portable?|The device should be portable.|Objective|
 |3|What is the main objective of the device?|Machine must be able to hit the striker|Objective|
 |4|Do you want the machine to have a User-Interface?|Machine should have a User-Interface.|Objective|
@@ -73,11 +73,10 @@ _Step 1: Prepare a list of design functions_
 
 |Sl.No|Functions|
 |-|-|
-|01|Th Device should slide on any slide of the board as per the user input.|
+|01|Th Device should move on side of the board as per the user input.|
 |02|Striking impact force of the device should be controllable.| 
-|03|Firing angle of the device should be controllable.|
-|04|The device should maintain and display scoreboard.|
-|05|The device should alert the user on earning every single point|
+|03|The device should be able to fire the striker at different angles(should take user input).|
+|04|The device should alert the user on earning every single point|
 
 ***
 
