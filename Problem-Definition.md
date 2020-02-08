@@ -21,9 +21,10 @@ There is a robotic competition organised in the KLETECH University. The Competit
 |8|Do you want to display scores in score board?|Device should display the scoreboard.|Function|
 |9|Do you want alerting mechanism in the machine?|Yes, the Machine should alert on scoring every single point.|Function|
 |10|What should be the size or dimensions of the device?|It should be of 35 inches in length and should easily fit on any side of the board.|Constraint|
-|11|Should device run on battery or on direct supply?|It should function on direct power supply.|Constraint|
+|11|Should device run on battery or on direct supply?|It should not be battery operated.|Constraint|
 |12|For how many continuous hours it must work?|Th device should work continuously for 3 hours.|Constraint|
 |13|How much the device should cost?|Machine should be made within 4000 Rupees.|Constraint|
+|14|How the device should function?|Device should take input from user and hit the the striker accordingly.|Constraint|
 
 ***
 
@@ -45,9 +46,10 @@ _Step 1: Prepare list of design objectives_
 |Sl.No|Objectives|
 |-|-|
 |01|The Device should be Semi-automatic.|
+|03|The device should be able to hit the striker according to input given by the user.|
 |02|The device should be portable.|
 |03|Machine should have a User-Interface.|
-|04|It should be controlled with the help of a controller preferably Bluetooth or Arduino.|
+|04|It should be controlled with the help of a remote control.|
 
 ***
 
@@ -57,10 +59,11 @@ _Step 1: Prepare a list of design constraints_
 
 |Sl.No|Constraints|
 |-|-|
-|01|The device should be of 35 inches in length and should easily fix on any side of the board|
+|01|The device should be of 35 inches in length and should easily fix on the side of the board|
 |02|The device should run on direct power supply.|
-|03|The device should work continuously for 3 hours.|
-|04| The device should be made within 4000 rupees|
+|03|The device should take input and then hit striker accordingly.|
+|04|The device should work continuously for 3 hours.|
+|05| The device should be made within 4000 rupees|
 
 ***
 
