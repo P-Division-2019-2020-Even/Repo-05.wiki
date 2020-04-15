@@ -1,5 +1,5 @@
 # Virtual Implementation
-## 3D MODELLING
+## 1. 3D MODELLING
 ### Subsystem 1: Firing Unit
 
 ![](https://user-images.githubusercontent.com/59957875/79371583-3a56fc80-7f72-11ea-9a37-b9e84e86a0c2.JPG)
@@ -16,7 +16,7 @@
 
 ![](https://user-images.githubusercontent.com/59957875/79371590-3c20c000-7f72-11ea-845b-525eaf4d1c00.JPG)
 
-## Motor Sizing
+## 2. Motor Sizing
 
 ### 1.Motor used in Striking the Striker
 
@@ -85,3 +85,6 @@ where perpendicular distance, r=7 cm
 therefore, T=14.5635 Kg-cm
 
 Therefore, the estimated torque of stepper motor is **14 Kg-cm** 
+
+## 3. Zip Folder of Autodesk files
+
