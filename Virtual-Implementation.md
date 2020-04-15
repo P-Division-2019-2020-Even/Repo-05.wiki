@@ -8,7 +8,7 @@
 
 ![](https://user-images.githubusercontent.com/59957875/79371578-3925cf80-7f72-11ea-90cd-97a6c4174be4.JPG)
 
-### Subsystem 3: Movement 
+### Subsystem 3: Bot Moving Unit
 
 ![](https://user-images.githubusercontent.com/59957875/79371598-3dea8380-7f72-11ea-9b5e-0d46d50e4432.JPG)
 
