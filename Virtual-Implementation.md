@@ -68,7 +68,7 @@ this implies, T=7.35 Kg-cm
 
 Therefore the rated rpm of geared DC motor at 12V will be **30 rpm** 
 
-### Motor used in Angle Adjustment
+### 3. Motor used in Angle Adjustment
 
 Vertical Force, F=mg
 
@@ -82,4 +82,6 @@ Torque, T=Fr
 
 where perpendicular distance, r=7 cm
 
-therefore, T=
+therefore, T=14.5635 Kg-cm
+
+Therefore, the estimated torque of stepper motor is **14 Kg-cm** 
