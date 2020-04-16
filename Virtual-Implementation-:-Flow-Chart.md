@@ -7,3 +7,6 @@
 ## 3.Firing Unit
 
 ![firing 123](https://user-images.githubusercontent.com/59958010/79446308-a598e100-7ffb-11ea-983f-d57ee6847f7e.jpg)
+
+## 4.Entire Flowchart Of The System
+![entire system (2)](https://user-images.githubusercontent.com/59958010/79446471-e264d800-7ffb-11ea-8804-e183cc94e77b.jpg)
