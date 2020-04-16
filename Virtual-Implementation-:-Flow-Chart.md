@@ -5,7 +5,5 @@
 ![movement](https://user-images.githubusercontent.com/59958010/79360136-1f2fc100-7f61-11ea-99a7-cf1315cf2ed5.jpg)
 
 ## 3.Firing Unit
-![firing unit](https://user-images.githubusercontent.com/59958010/79415436-11af2100-7fcb-11ea-96dd-a653e3ae14f7.jpg)
 
-## 4.Entire Flowchart Of The System
-![entire sys](https://user-images.githubusercontent.com/59958010/79415655-913cf000-7fcb-11ea-9dfe-0b31fa222a2a.jpg)
+![firing 123](https://user-images.githubusercontent.com/59958010/79446308-a598e100-7ffb-11ea-983f-d57ee6847f7e.jpg)
