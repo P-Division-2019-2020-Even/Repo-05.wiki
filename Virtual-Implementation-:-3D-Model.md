@@ -15,3 +15,7 @@
 ## Entire Assembly of the Bot
 
 ![](https://user-images.githubusercontent.com/59957875/79371590-3c20c000-7f72-11ea-845b-525eaf4d1c00.JPG)
+
+## Carrom Bot
+
+![](https://user-images.githubusercontent.com/59957875/81467384-eac4c300-91f5-11ea-90f0-4fec609981e9.JPG)
