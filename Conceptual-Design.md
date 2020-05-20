@@ -8,7 +8,7 @@
 ## 3.2 Concept Generation
 ### 3.2.1 Concept 1
 
-![](https://user-images.githubusercontent.com/59957875/74246247-36a4c080-4d0a-11ea-9ba0-b1c1254cf5a6.jpg)
+![](https://user-images.githubusercontent.com/59957875/82461193-c3b0a000-9ad7-11ea-817e-71cc27391396.jpg)
 
 Fig 1: Conceptual Design 1
 
