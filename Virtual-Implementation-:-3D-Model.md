@@ -10,12 +10,12 @@
 
 ### Subsystem 3: Bot Moving Unit
 
-![](https://user-images.githubusercontent.com/59957875/79371598-3dea8380-7f72-11ea-9b5e-0d46d50e4432.JPG)
+![](https://user-images.githubusercontent.com/59957875/82560610-6a0bac80-9b8f-11ea-82db-b3cfed517072.JPG)
 
 ## Entire Assembly of the Bot
 
-![](https://user-images.githubusercontent.com/59957875/79371590-3c20c000-7f72-11ea-845b-525eaf4d1c00.JPG)
+![](https://user-images.githubusercontent.com/59957875/82560625-6d069d00-9b8f-11ea-9beb-19c860bf75e6.JPG)
 
 ## Carrom Bot
 
-![](https://user-images.githubusercontent.com/59957875/81467384-eac4c300-91f5-11ea-90f0-4fec609981e9.JPG)
+![](https://user-images.githubusercontent.com/59957875/82560602-6546f880-9b8f-11ea-88e7-a3f22c346b5e.JPG)
